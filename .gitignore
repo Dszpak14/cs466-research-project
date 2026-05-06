@@ -1,0 +1,17 @@
+# API keys and environment variables
+.env
+
+# Large data files (optional - GitHub has 100MB file limit)
+experiment_results_final.csv
+experiment_results_final.json
+experiment_results_annotated.csv
+experiment_results_progress.csv
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Mac system files
+.DS_Store
+.env
